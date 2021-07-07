@@ -7,4 +7,4 @@ https://developer.whereismytransport.com
 
 
 https://www.inegi.org.mx/datos/
-
+https://blog.google/products/search/search-language-understanding-bert/
