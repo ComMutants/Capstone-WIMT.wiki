@@ -23,7 +23,7 @@ USAGE: -
 ## NLP:
 
 ### 1. https://medium.com/dair-ai/beto-spanish-bert-420e4860d2c6
-https://github.com/dccuchile/beto
+### https://github.com/dccuchile/beto
 
 Implementation of BERT in Spanish (BETO), giving access to the downloads of the cased and uncased versions.
 USAGE: Pivotal if we decide for BETO as our model.
@@ -67,7 +67,7 @@ Machine learning article writer.
 USAGE: Not at the moment.
 
 ### 3. https://clevertap.com/blog/push-notification-best-practices/
-https://savvyapps.com/blog/push-notification-increase-engagement
+### https://savvyapps.com/blog/push-notification-increase-engagement
 How to make push up notification more interesting to read.
 USAGE: Getting inspiration for increasing the rate of opened messages.
 
