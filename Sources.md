@@ -41,6 +41,18 @@ USAGE: For deeper knowledge on how BETO is build.
 ### 5. https://www.youtube.com/watch?v=mvh7DV84mr4
 Sentimental analysis video tutorial using BERT (1h 30 min in Spanish)
 
+### 6. https://huggingface.co/mrm8488/bert2bert_shared-spanish-finetuned-paws-x-paraphrasing?text=El+pionero+suizo+John+Sutter+%281803-1880%29+llegó+a+Alta+California+con+otros+colonos+euroamericanos+en+agosto+de+1839.
+Model for paraphrasing in Spanish.
+USAGE: For solving P1.
+
+### 7. https://huggingface.co/mrm8488/bert2bert_shared-spanish-finetuned-summarization?text=
+BETO for text summarisation.
+USAGE: Maybe
+
+### 8. https://huggingface.co/mrm8488/bert-spanish-cased-finetuned-ner?text=Me+llamo+Wolfgang+y+vivo+en+Berlin
+BETO for tokenization
+USAGE: For detecting names and places.
+
 ## Mexican sources:
 
 ### 1. https://www.inegi.org.mx/datos/
